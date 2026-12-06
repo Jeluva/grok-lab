@@ -1,0 +1,6 @@
+203.0.113.5 - - [06/Dec/2026:10:00:01 +0000] "GET /index.html HTTP/1.1" 200 1024 "-" "curl/8.5"
+203.0.113.5 - - [06/Dec/2026:10:00:02 +0000] "GET /api/items?page=2 HTTP/1.1" 200 512 "-" "curl/8.5"
+198.51.100.7 - bob [06/Dec/2026:10:00:05 +0000] "POST /api/login HTTP/1.1" 401 - "https://x.dev/" "Mozilla/5.0"
+198.51.100.7 - bob [06/Dec/2026:10:00:09 +0000] "POST /api/login HTTP/1.1" 200 90 "https://x.dev/" "Mozilla/5.0"
+192.0.2.44 - - [06/Dec/2026:10:01:00 +0000] "GET /missing HTTP/1.1" 404 153 "-" "Googlebot/2.1"
+linea corrupta que no es un log
